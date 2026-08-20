@@ -1,6 +1,6 @@
 import { HERO_CONTENT } from '../constants/index';
 import photoprofile from '../assets/Profile.jpg';
-import { delay, motion } from "framer-motion"
+import { motion } from "framer-motion"
 
 const container =(delay) => ({
   hidden: { x:-100, opacity: 0 },

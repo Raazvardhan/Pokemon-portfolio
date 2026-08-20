@@ -1,6 +1,6 @@
 import aboutimg from "../assets/about.jpg"
 import { ABOUT_TEXT } from "../constants"
-import { delay, motion } from "framer-motion"
+import { motion } from "framer-motion"
 
 
 
